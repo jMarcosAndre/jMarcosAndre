@@ -1,6 +1,6 @@
 <div align="center">
 
-# João Marcos André
+# João Marcos André Vaz de Almeida
 
 **Segurança da Informação | SOC e GRC**
 
